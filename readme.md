@@ -5,6 +5,7 @@
 | 1 | [Automate AWS Infrastructure](#automate-aws-infrastructure) | Provision a VPC, subnet, route table, internet gateway, security group and EC2 instance, and deploy a Docker container |
 | 2 | [Modularize Project](#modularize-project) | Divide the Terraform resources into reusable modules |
 | 3 | [Terraform & AWS EKS](#terraform--aws-eks) | Automate provisioning of an EKS cluster |
+| 4 | [Complete CI/CD with Terraform](https://github.com/simon-knudsen/terraform-cicd) ↗ | Add a Terraform provisioning stage to a Jenkins CI/CD pipeline that builds, provisions and deploys to AWS EC2 (separate repo) |
 
 <br>
 
