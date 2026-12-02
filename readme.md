@@ -41,7 +41,9 @@ _Architecture: VPC, subnet, route table and security group behind an internet ga
 
 ## Project iterations
 
-### 1. [EC2 + Docker](../../tree/master)
+### 1. EC2 + Docker
+
+**Branch:** `master`
 
 **Goal:** provision a complete AWS environment and deploy a Docker container to it with no manual steps.
 
@@ -89,7 +91,9 @@ _The nginx container running on the server, started by the entry script._
 
 _The app live on the server's public IP._
 
-### 2. [Modules](../../tree/feature/modules)
+### 2. Modules
+
+**Branch:** `feature/modules`
 
 **Goal:** turn the single `main.tf` into reusable building blocks.
 
@@ -105,7 +109,9 @@ _Module structure: the root module calls the `webserver` and `subnet` modules._
 
 _Folder structure: each child module lives in its own folder under `modules/`._
 
-### 3. [EKS](../../tree/feature/eks)
+### 3. EKS
+
+**Branch:** `feature/eks`
 
 **Goal:** provision a Kubernetes cluster that is ready to run applications.
 
@@ -149,12 +155,13 @@ _System pods running in the cluster, including CoreDNS, kube-proxy and the VPC C
 
 _`kubectl get node` confirming the three worker nodes are Ready._
 
-### 4. [CI/CD with Jenkins ↗](https://github.com/simon-knudsen/terraform-cicd)
+### 4. CI/CD with Jenkins
+
+**Repository:** `terraform-cicd` (separate repo)
 
 **Goal:** make infrastructure provisioning part of the delivery pipeline.
 
 - Added a Terraform provisioning stage to a Jenkins pipeline that builds the app, provisions the EC2 server and deploys to it
-- Kept in a separate repository, linked in the heading above
 
 ## Key design decisions and trade-offs
 
