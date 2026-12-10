@@ -111,10 +111,6 @@ The third iteration expanded the infrastructure from a single EC2 instance to a 
 - Enabled CoreDNS, kube-proxy, VPC CNI and EKS Pod Identity Agent add-ons.
 - Configured cluster creator administrator permissions to allow access through `kubectl`.
 
-![AWS EKS architecture](images/eks-architecture.png)
-
-_EKS control plane and worker nodes distributed across three availability zones._
-
 ![Terraform EKS apply complete](images/eks-apply-complete.png)
 
 _Terraform successfully provisioning all 62 infrastructure resources._
