@@ -138,8 +138,6 @@ The goal was to connect application builds, infrastructure provisioning and appl
 - Automated application deployment to the provisioned EC2 server.
 - Committed the version bump back to GitHub at the end of the pipeline.
 
-The Jenkins pipeline is implemented in a separate repository: [terraform-cicd](https://github.com/simon-knudsen/terraform-cicd).
-
 <!-- NEW DIAGRAM: Save as images/terraform-cicd-architecture.png -->
 
 ![Terraform CI/CD architecture](images/terraform-cicd-architecture.png)
