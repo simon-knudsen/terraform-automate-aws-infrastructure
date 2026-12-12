@@ -131,10 +131,12 @@ The final iteration introduced CI/CD automation to make infrastructure provision
 
 The goal was to connect application builds, infrastructure provisioning and application deployment through Jenkins.
 
+- Automatically incremented the application version with Maven at the start of each build, so every Docker image gets a unique tag.
 - Added a Terraform provisioning stage to a Jenkins pipeline.
 - Integrated Terraform with the application build process.
 - Automated EC2 infrastructure provisioning through the pipeline.
 - Automated application deployment to the provisioned EC2 server.
+- Committed the version bump back to GitHub at the end of the pipeline.
 
 The Jenkins pipeline is implemented in a separate repository: [terraform-cicd](https://github.com/simon-knudsen/terraform-cicd).
 
